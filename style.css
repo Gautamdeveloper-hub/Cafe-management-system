@@ -1,0 +1,119 @@
+@import url("https://fonts.googleapis.com/css2?family=Miniver&family=Poppins:wght@300;400;500&family=Rubik+Gemstones&family=Rubik+Storm&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Poppins", sans-serif;
+}
+li {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+img {
+  width: 100%;
+}
+:root {
+  --white-color: #fff;
+  --dark-color: #252525;
+  --primary-color: #3b141c;
+  --secondary-color: #f3961c;
+  --light-pink-color: #faf4f5;
+  --medium-gray-color: #ccc;
+}
+
+header {
+  background-color: #3b141c;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  padding: 10px;
+
+  .logo {
+    color: var(--white-color);
+    padding-right: 50px;
+  }
+
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    align-items: center;
+    gap: 10px;
+  }
+}
+.navbar .menu .link {
+  color: var(--white-color);
+  font-size: 16px;
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-size: 16px;
+  transition: 0.5s ease-in-out;
+}
+
+.navbar .menu .link:hover {
+  background-color: var(--secondary-color);
+}
+.section-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.section-detalis {
+  margin: 20px 0 0 0px;
+}
+.title {
+  font-family: "Miniver", cursive;
+  font-size: 36px;
+  color: var(--secondary-color);
+  margin: -30px 10px 0 0;
+}
+.subtitle {
+  width: 25vw;
+  font-size: 25px;
+  margin: 0 0 20px 0;
+}
+.description {
+  font-size: 16px;
+  width:35vw;
+}
+
+.images img {
+  width: 35vw;
+  margin: 50px 0 0 60px ;
+}
+.buttons {
+  margin: 40px 10px 0 0;
+}
+ .order-btn {
+  background-color: #f3961c;
+  padding: 10px ;
+  border-radius: 20px;
+  color: var(--light-pink-color);
+
+}
+ 
+ .contact-us{
+ border: 2px solid var(--medium-gray-color);
+ padding: 10px;
+ margin-left: 8px;
+ border-radius: 25px;
+ color: var(--secondary-color);
+}
+
+.contact-us:hover{
+  background-color: #f3961c;
+  border: none;
+  color: whitesmoke;
+}
+
+@media (max-width:900px){
+  
+  
+}
